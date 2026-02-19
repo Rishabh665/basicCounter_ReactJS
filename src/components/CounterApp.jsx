@@ -1,3 +1,27 @@
+//-------------------------------------Basic--------------------------------------------------------------------------
+
+import React, { useState } from "react";
+
+const CounterApp = () => {
+  let [count, setDisplayCount] = useState(0);
+
+  return (
+    <>
+      <div>
+        <h1>Count:{count}</h1>
+      </div>
+      <div>
+        <button onClick={() => setDisplayCount((count -= 1))}>-</button>
+        <button onClick={() => setDisplayCount((count += 1))}>+</button>
+        <button onClick={() => setDisplayCount(0)}>reset</button>
+      </div>
+    </>
+  );
+};
+
+export default CounterApp;
+
+//---------------------------------------------------------------------------------
 // imports: useState etc...
 
 // import { useState } from "react";
@@ -41,26 +65,3 @@
 //   );
 // };
 // export default CounterApp;
-
-//-------------------------------------Basic--------------------------------------------------------------------------
-
-import React, { useState } from "react";
-
-const CounterApp = () => {
-  let [count, setDisplayCount] = useState(0);
-
-  return (
-    <>
-      <div>
-        <h1>Count:{count}</h1>
-      </div>
-      <div>
-        <button onClick={() => setDisplayCount((count -= 1))}>-</button>
-        <button onClick={() => setDisplayCount((count += 1))}>+</button>
-        <button onClick={() => setDisplayCount(0)}>reset</button>
-      </div>
-    </>
-  );
-};
-
-export default CounterApp;
